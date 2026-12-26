@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Best Month to Visit — WorldWeatherWeb</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <img src="icons/icon-48.png" alt="" width="32" height="32">
+  <div>
+    <h1>Best Month to Visit</h1>
+    <p>158 destinations · climate normals · works offline</p>
+  </div>
+</header>
+
+<label class="sr-only" for="search">Search a destination</label>
+<input id="search" type="search" placeholder="Search a destination… e.g. Bali"
+       autocomplete="off" autofocus>
+<ul id="results" role="listbox" aria-label="Destinations"></ul>
+<section id="detail" hidden></section>
+
+<button id="highlight" type="button">
+  Highlight destinations on this page
+</button>
+<p id="status" role="status"></p>
+
+<footer>
+  Data: <a href="https://worldweatherweb.com/" target="_blank" rel="noopener">worldweatherweb.com</a>
+  · <a href="https://wordpress.org/plugins/worldweatherweb-climate-widget/" target="_blank" rel="noopener">WordPress plugin</a>
+</footer>
+
+<script src="lib/search.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
